@@ -5,7 +5,10 @@ Welcome to our offical GitHub page! Nice to meet you! :smile:
 Have any questions or comments about us? Suggest an improvement to any of our websites we create? No problem! See below for where you can find us! :wink:
 
 ### Websites
-- [Main website](https://ttnrtsite.me)
-  - [Backup link](https://backup.ttnrtsite.me)
-- [TTGit profile](https://git.ttnrtsite.me/TTNRT)
-- [myTT profile](https://ttnrtsite.me/user_profile?id=2)
+- [Main website]
+  - [Backup link]
+- [TTGit profile]
+
+[TTGit profile]: https://git.ttnrtsite.me/TTNRT
+[Backup link]: https://backup.ttnrtsite.me
+[Main website]: https://ttnrtsite.me
